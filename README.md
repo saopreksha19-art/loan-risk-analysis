@@ -1,21 +1,20 @@
-# Loan Risk Analysis
+# Loan Risk Analysis Dashboard
 
-An end-to-end data analytics project that explores **1.3M+ Lending Club loan records** to identify borrower risk, analyse charge-off patterns, and provide data-driven lending recommendations.
-
-**Live Dashboard:**  
-https://public.tableau.com/app/profile/preksha.sao/viz/LoanRiskAnalysisDashboard_17852646395550/EXECUTIVESUMMARY
+An end-to-end data analytics project that analyzes Lending Club loan data to identify borrower risk patterns, evaluate loan performance, and generate actionable business insights using Python, SQL, SQLite, and Tableau.
 
 ---
 
 ## Project Overview
 
-This project analyses historical loan data to answer key business questions such as:
+This project demonstrates a complete data analytics workflow, from data preprocessing to dashboard development. The analysis focuses on understanding borrower behaviour, identifying risk factors, and supporting data-driven lending decisions.
 
-- Which borrowers are most likely to default?
-- How do credit grade, DTI, employment length, and loan purpose affect risk?
-- What insights can help lenders reduce charge-offs?
+### Objectives
 
-The analysis was performed using Python, SQL, SQLite, and Tableau.
+- Clean and preprocess raw loan data
+- Perform exploratory data analysis (EDA)
+- Execute SQL-based business analysis using SQLite
+- Build an interactive Tableau dashboard
+- Generate business insights and recommendations
 
 ---
 
@@ -23,10 +22,44 @@ The analysis was performed using Python, SQL, SQLite, and Tableau.
 
 - Python
 - Pandas
-- SQLite
+- NumPy
 - SQL
-- Tableau Public
+- SQLite
+- Tableau
 - Jupyter Notebook
+
+---
+
+## Project Structure
+
+```text
+loan-risk-analysis/
+│
+├── data/
+│   ├── cleaned_loan_data.csv
+│   └── loan_analysis.db
+│
+├── images/
+│   ├── executive-summary.png
+│   ├── loan-risk-analysis.png
+│   └── risk-insights.png
+│
+├── notebooks/
+│   └── loan_risk_analysis.ipynb
+│
+├── sql/
+│   ├── 01_create_database.sql
+│   ├── 02_basic_analysis.sql
+│   ├── 03_risk_analysis.sql
+│   └── 04_business_insights.sql
+│
+├── tableau/
+│   └── Loan Risk Analysis Dashboard.twbx
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
 
 ---
 
@@ -46,48 +79,89 @@ The analysis was performed using Python, SQL, SQLite, and Tableau.
 
 ---
 
-## Key Insights
+## Key Analyses
 
-- Grade G loans have the highest charge-off rate.
-- Borrowers with DTI above 30% present significantly higher risk.
-- Small Business loans show the highest default rates.
-- 60-month loans perform worse than 36-month loans.
-- Mortgage holders generally have lower default rates than renters.
+The project includes:
+
+- Loan status distribution
+- Credit grade analysis
+- Interest rate analysis
+- Home ownership analysis
+- Employment length analysis
+- Debt-to-income (DTI) analysis
+- Loan purpose analysis
+- Verification status analysis
+- Loan term analysis
+- High-risk borrower identification
 
 ---
 
-## Repository Structure
+## Key Insights
 
+- Grade A and Grade B borrowers exhibited the lowest default risk.
+- Borrowers with higher debt-to-income ratios showed a greater probability of default.
+- Debt consolidation was the most common loan purpose.
+- Interest rates increased consistently for lower credit grades.
+- Longer employment history generally corresponded to lower lending risk.
+
+---
+
+## Business Recommendations
+
+- Strengthen underwriting for borrowers with high DTI ratios.
+- Offer preferential interest rates to low-risk borrowers.
+- Closely monitor high-risk loan segments.
+- Use borrower segmentation to improve lending decisions.
+- Develop targeted risk strategies based on credit grade and employment history.
+
+---
+
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/saopreksha19-art/loan-risk-analysis.git
 ```
-loan-risk-analysis/
-│
-├── notebooks/
-├── sql/
-├── tableau/
-├── images/
-├── README.md
-└── requirements.txt
+
+Navigate to the project directory:
+
+```bash
+cd loan-risk-analysis
 ```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook notebooks/loan_risk_analysis.ipynb
+```
+
+---
+
+## Tableau Dashboard
+
+The interactive dashboard is available on Tableau Public:
+
+**https://public.tableau.com/views/LoanRiskAnalysisDashboard_17852646395550/EXECUTIVESUMMARY**
 
 ---
 
 ## Repository Contents
 
-- Data cleaning and preprocessing in Python
-- SQL-based exploratory analysis
-- Interactive Tableau dashboard
-- Business insights and recommendations
-
----
-
-## Dataset
-
-The analysis uses the Lending Club Loan Dataset (1.3M+ records). The dataset is not included in this repository because it exceeds GitHub's file size limit.
+- **Notebook** – Complete data cleaning and exploratory analysis
+- **SQL** – Database creation and business analysis queries
+- **Tableau** – Interactive dashboard
+- **Images** – Dashboard screenshots
+- **Data** – Cleaned dataset and SQLite database
 
 ---
 
 ## Author
 
 **Preksha Sao**
-
-GitHub: https://github.com/saopreksha19-art
