@@ -1,6 +1,19 @@
-data/cleaned_loan_data.csv
-data/loan_analysis.db.venv/
+# Python virtual environment
+.venv/
+
+# Python cache
 __pycache__/
-.ipynb_checkpoints/
-.DS_Store
 *.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# SQLite
+*.db-journal
+
+# Large data files
+data/loan_analysis.db
+data/cleaned_loan_data.csv
